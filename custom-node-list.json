@@ -1,7 +1,16 @@
-{
-  "title": "ComfyUI-Title-Memo",
-  "author": "xujianjian2004",
-  "url": "https://github.com/xujianjian2004/ComfyUI-Title-Memo",
-  "description": "Add title, comment and memo functions to nodes, which support custom styles and automatic word wrapping, compatible with Nodes 2.0.",
-  "category": "utils"
-},
+[
+  {
+    "title": "ComfyUI-Size-Selection",
+    "author": "xujianjian2004",
+    "url": "https://github.com/xujianjian2004/ComfyUI-Size-Selection",
+    "description": "ComfyUI custom node for selecting image resolutions via a graphical UI. Supports 4 preset tiers (SD/HD/FHD/QHD) × 9 aspect ratios, plus a custom mode with live preview. Outputs width and height integers for any downstream node.",
+    "category": "utils"
+  },
+  {
+    "title": "ComfyUI-Title-Memo",
+    "author": "xujianjian2004",
+    "url": "https://github.com/xujianjian2004/ComfyUI-Title-Memo",
+    "description": "Add title, comment and memo functions to nodes, which support custom styles and automatic word wrapping, compatible with Nodes 2.0.",
+    "category": "utils"
+  }
+]
