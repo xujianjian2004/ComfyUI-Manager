@@ -1,15 +1,25 @@
 [
   {
+    "author": "xujianjian2004",
+    "title": "WOSAI-ComfyUI",
+    "reference": "https://github.com/xujianjian2004/WOSAI-ComfyUI",
+    "install_type": "git-clone",
+    "description": "ComfyUI enhancement plugin, featuring UI interaction components, universal sliders, floating panels, internationalization (i18n), node management, and a frontend styling customization toolkit"
+    "category": "utils"
+  },
+  {
     "title": "ComfyUI-Size-Selection",
     "author": "xujianjian2004",
-    "url": "https://github.com/xujianjian2004/ComfyUI-Size-Selection",
+    "reference": "https://github.com/xujianjian2004/ComfyUI-Size-Selection",
+    "install_type": "git-clone",
     "description": "ComfyUI custom node for selecting image resolutions via a graphical UI. Supports 4 preset tiers (SD/HD/FHD/QHD) × 9 aspect ratios, plus a custom mode with live preview. Outputs width and height integers for any downstream node.",
     "category": "utils"
   },
   {
     "title": "ComfyUI-Title-Memo",
     "author": "xujianjian2004",
-    "url": "https://github.com/xujianjian2004/ComfyUI-Title-Memo",
+    "reference": "https://github.com/xujianjian2004/ComfyUI-Title-Memo",
+    "install_type": "git-clone",
     "description": "Add title, comment and memo functions to nodes, which support custom styles and automatic word wrapping, compatible with Nodes 2.0.",
     "category": "utils"
   }
